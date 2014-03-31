@@ -26,6 +26,8 @@ This is a no-op. It simply logs "break!". Future versions of Expresssion Machine
 
 # getElement(index)
 
+*array* **getElement(_index_)** *any*
+
 # createObject
 
 # createObject(count)
