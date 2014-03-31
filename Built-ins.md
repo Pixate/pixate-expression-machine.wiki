@@ -9,7 +9,7 @@
 - map(func(_element_, _index_):_any_):_array_
 - pop():any
 - push(_any_)
-- reduce(func(_any_, _any_, _index_),_first_):_any_
+- reduce(func(_any_, _any_, _index_), _first_):_any_
 - reverse()
 - shift(_any_)
 - unshift():_any_
@@ -35,6 +35,8 @@ no methods
 no methods
 
 ## Null
+
+no methods
 
 ## Object
 
