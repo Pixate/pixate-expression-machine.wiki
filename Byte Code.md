@@ -8,88 +8,92 @@ If a “before” stack diagram contains an en-dash, that indicates that no item
 
 If an instruction can include configuration data, that is shown in parenthesis following but touching the instruction name. A comma-delimited list of one or more types appears in the parenthesis.
 
-#break
+# break
 
 This is a no-op. It simply logs "break!". Future versions of Expresssion Machine may stop processing when this is encountered.
 
-#createArray
+# createArray
 
 *mark* *elem1* *elem2* *...* *elemN* **createArray** *array*
 
-#createArray(count)
+# createArray(count)
 
-#getElement
+*elem1* *elem2* *...* *elemN* *uint* **createArray** *array*
 
-#getElement(index)
+# getElement
 
-#createObject
+*uint* *array* **getElement** *any*
 
-#createObject(count)
+# getElement(index)
 
-#getProperty
+# createObject
 
-#getProperty(name)
+# createObject(count)
 
-#apply
+# getProperty
 
-#apply(name)
+# getProperty(name)
 
-#invoke
+# apply
 
-#invoke(count)
+# apply(name)
 
-#invoke(name)
+# invoke
 
-#invoke(name, count)
+# invoke(count)
 
-#execute
+# invoke(name)
 
-#pop
+# invoke(name, count)
 
-#push(value-type)
+# execute
 
-#global
+# pop
 
-#swap
+# push(value-type)
 
-#dup
+# global
 
-#getSymbol
+# swap
 
-#getSymbol(name)
+# dup
 
-#setSymbol
+# getSymbol
 
-#setSymbol(name)
+# getSymbol(name)
 
-#add
+# setSymbol
 
-#sub
+# setSymbol(name)
 
-#mul
+# add
 
-#div
+# sub
 
-#neg
+# mul
 
-#and
+# div
 
-#or
+# neg
 
-#not
+# and
 
-#lt
+# or
 
-#le
+# not
 
-#eq
+# lt
 
-#ne
+# le
 
-#ge
+# eq
 
-#gt
+# ne
 
-#if
+# ge
 
-#ifelse
+# gt
+
+# if
+
+# ifelse
