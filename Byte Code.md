@@ -25,7 +25,7 @@ _elem1_ _elem2_ _..._ _elemN_ **createArray(**_size_**)** _array_
 
 # getElement
 
-_uint_ _array_ **getElement** _any_
+_array_ _uint_ **getElement** _any_
 
 
 # getElement(index)
@@ -35,17 +35,17 @@ _array_ **getElement(**_index_**)** _any_
 
 # createObject
 
-_mark_ _key1_ _value1_ _key2_ _value2_ _keyN_ _valueN_ **createObject** _object_
+_mark_ _key1_ _value1_ _key2_ _value2_ _..._ _keyN_ _valueN_ **createObject** _object_
 
 
 # createObject(count)
 
-_key1_ _value1_ _key2_ _value2_ _keyN_ _valueN_ **createObject(**_size_**)** _object_
+_key1_ _value1_ _key2_ _value2_ _..._ _keyN_ _valueN_ **createObject(**_size_**)** _object_
 
 
 # getProperty
 
-_string_ _object_ **getProperty** _any_
+_object_ _string_ **getProperty** _any_
 
 
 # getProperty(name)
@@ -55,82 +55,158 @@ _object_ **getProperty(**_name_**)** _any_
 
 # apply
 
-_function_ _object_ _array_ **apply** _result_
+_array_ _object_ _function_ **apply** _result_
 
 
 # apply(name)
 
-_function_ _array_ **apply(**_name_**)** _result_
+_array_ _function_ **apply(**_name_**)** _result_
 
 
 # invoke
 
-_function_ _object_ _mark_ _arg1_ _arg2_ _argN_ **invoke** _result_
+_mark_ _arg1_ _arg2_ _..._ _argN_ _object_ _function_ **invoke** _result_
 
 
 # invoke(count)
 
-_function_ _object_ _arg1_ _arg2_ _argN_ **invoke(**_argCount_**)** _result_
+_arg1_ _arg2_ _..._ _argN_ _object_ _function_ **invoke(**_argCount_**)** _result_
 
 
 # invoke(name)
 
-_mark_ _arg1_ _arg2_ _argN_ **invoke(**_name_**)** _result_
+_mark_ _arg1_ _arg2_ _..._ _argN_ **invoke(**_name_**)** _result_
 
 
 # invoke(name, count)
 
-_arg1_ _arg2_ _argN_ **invoke(**_name_, _count_**)** _result_
+_arg1_ _arg2_ _..._ _argN_ **invoke(**_name_, _count_**)** _result_
 
 
 # execute
 
+_block_ **exec** _result_
+
+
 # pop
+
+_any_ **pop** _—_
+
 
 # push(value-type)
 
+_—_ **push(**_any_**)** _any_
+
+
 # global
+
+_—_ **global** _object_
+
 
 # swap
 
+_any1_ _any2_ **swap** _any2_ _any1_
+
+
 # dup
+
+_any_ **dup** _any_ _any_
+
 
 # getSymbol
 
+_string_ **getSymbol** _any_
+
+
 # getSymbol(name)
+
+_—_ **getSymbol(**_name_**)** _any_
+
 
 # setSymbol
 
+_string_ _any_ **setSymbol** _—_
+
+
 # setSymbol(name)
+
+_any_ **setSymbol(**_name_**)** _—_
+
 
 # add
 
+_double1_ _double2_ **add** _double_
+
+
 # sub
+
+_double1_ _double2_ **sub** _double_
+
 
 # mul
 
+_double1_ _double2_ **mul** _double_
+
+
 # div
+
+_double1_ _double2_ **div** _double_
+
 
 # neg
 
+_double_ **neg** _double_
+
+
 # and
+
+_boolean1_ _boolean2_ **and** _boolean_
 
 # or
 
+_boolean1_ _boolean2_ **or** _boolean_
+
+
 # not
+
+_boolean_ **not** _boolean_
+
 
 # lt
 
+_double1_ _double2_ **lt** _boolean_
+
+
 # le
+
+_double1_ _double2_ **le** _boolean_
+
 
 # eq
 
+_double1_ _double2_ **eq** _boolean_
+
+
 # ne
+
+_double1_ _double2_ **ne** _boolean_
+
 
 # ge
 
+_double1_ _double2_ **ge** _boolean_
+
+
 # gt
+
+_double1_ _double2_ **gt** _boolean_
+
 
 # if
 
+_boolean_ _block_ **if** _result_
+
+
 # ifelse
+
+_boolean_ _true-block_ _false-block_ *ifelse* _result_
