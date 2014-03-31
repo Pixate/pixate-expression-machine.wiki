@@ -6,14 +6,14 @@ statements
     |   statement
     ;
 
-// level 0
+// level 1
 
 statement
     :   function-declaration
     |   instruction
     ;
 
-// level 1
+// level 2
 
 function-declaration
     :   'asmfunc' name '(' parameters ')' block
@@ -57,7 +57,7 @@ instruction
     |   block
     ;
 
-// level 2
+// level 3
 
 name
     :   IDENTIFIER
@@ -151,7 +151,7 @@ push-shortcut
     |   'global'
     ;
 
-// level 3
+// level 4
 
 parameter
     :   IDENTIFIER
@@ -177,7 +177,7 @@ create-object-instruction
     |   ']}' '(' INTEGER ')'
     ;
 
-// level 4
+// level 5
 
 simple-type
     :   NUMBER

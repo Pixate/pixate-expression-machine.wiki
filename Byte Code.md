@@ -1,5 +1,3 @@
-Byte Code
-
 - break
 - createArray
 - createArray(count)
