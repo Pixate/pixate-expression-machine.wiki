@@ -209,4 +209,4 @@ _boolean_ _block_ **if** _result_
 
 # ifelse
 
-_boolean_ _true-block_ _false-block_ *ifelse* _result_
+_boolean_ _true-block_ _false-block_ **ifelse** _result_
