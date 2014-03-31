@@ -12,41 +12,76 @@ If an instruction can include configuration data, that is shown in parenthesis f
 
 This is a no-op. It simply logs "break!". Future versions of Expresssion Machine may stop processing when this is encountered.
 
+
 # createArray
 
-*mark* *elem1* *elem2* *...* *elemN* **createArray** *array*
+_mark_ _elem1_ _elem2_ _..._ _elemN_ **createArray** _array_
+
 
 # createArray(count)
 
-*elem1* *elem2* *...* *elemN* *uint* **createArray** *array*
+_elem1_ _elem2_ _..._ _elemN_ **createArray(**_size_**)** _array_
+
 
 # getElement
 
-*uint* *array* **getElement** *any*
+_uint_ _array_ **getElement** _any_
+
 
 # getElement(index)
 
-*array* **getElement(**_index_**)** *any*
+_array_ **getElement(**_index_**)** _any_
+
 
 # createObject
 
+_mark_ _key1_ _value1_ _key2_ _value2_ _keyN_ _valueN_ **createObject** _object_
+
+
 # createObject(count)
+
+_key1_ _value1_ _key2_ _value2_ _keyN_ _valueN_ **createObject(**_size_**)** _object_
+
 
 # getProperty
 
+_string_ _object_ **getProperty** _any_
+
+
 # getProperty(name)
+
+_object_ **getProperty(**_name_**)** _any_
+
 
 # apply
 
+_function_ _object_ _array_ **apply** _result_
+
+
 # apply(name)
+
+_function_ _array_ **apply(**_name_**)** _result_
+
 
 # invoke
 
+_function_ _object_ _mark_ _arg1_ _arg2_ _argN_ **invoke** _result_
+
+
 # invoke(count)
+
+_function_ _object_ _arg1_ _arg2_ _argN_ **invoke(**_argCount_**)** _result_
+
 
 # invoke(name)
 
+_mark_ _arg1_ _arg2_ _argN_ **invoke(**_name_**)** _result_
+
+
 # invoke(name, count)
+
+_arg1_ _arg2_ _argN_ **invoke(**_name_, _count_**)** _result_
+
 
 # execute
 
