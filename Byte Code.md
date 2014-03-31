@@ -14,44 +14,82 @@ This is a no-op. It simply logs "break!". Future versions of Expresssion Machine
 
 #createArray
 
-_mark_ _elem1_ _elem2_ ... _elemN_ *createArray* _array_
+*mark* *elem1* *elem2* *...* *elemN* **createArray** *array*
 
-- createArray(count)
-- getElement
-- getElement(index)
-- createObject
-- createObject(count)
-- getProperty
-- getProperty(name)
-- apply
-- apply(name)
-- invoke
-- invoke(count)
-- invoke(name)
-- invoke(name, count)
-- execute
-- pop
-- push(value-type)
-- global
-- swap
-- dup
-- getSymbol
-- getSymbol(name)
-- setSymbol
-- setSymbol(name)
-- add
-- sub
-- mul
-- div
-- neg
-- and
-- or
-- not
-- lt
-- le
-- eq
-- ne
-- ge
-- gt
-- if
-- ifelse
+#createArray(count)
+
+#getElement
+
+#getElement(index)
+
+#createObject
+
+#createObject(count)
+
+#getProperty
+
+#getProperty(name)
+
+#apply
+
+#apply(name)
+
+#invoke
+
+#invoke(count)
+
+#invoke(name)
+
+#invoke(name, count)
+
+#execute
+
+#pop
+
+#push(value-type)
+
+#global
+
+#swap
+
+#dup
+
+#getSymbol
+
+#getSymbol(name)
+
+#setSymbol
+
+#setSymbol(name)
+
+#add
+
+#sub
+
+#mul
+
+#div
+
+#neg
+
+#and
+
+#or
+
+#not
+
+#lt
+
+#le
+
+#eq
+
+#ne
+
+#ge
+
+#gt
+
+#if
+
+#ifelse
