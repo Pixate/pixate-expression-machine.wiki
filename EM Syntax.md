@@ -1,5 +1,3 @@
-EM Syntax
-
 ```
 // level 0
 
