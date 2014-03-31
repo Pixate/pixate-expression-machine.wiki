@@ -161,6 +161,7 @@ parameter
 if-instruction
     :   'if' '(' instructions ')' block
     |   'if' '(' instructions ')' block 'else' block
+    |   'if'
     ;
 
 create-array-instruction
