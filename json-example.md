@@ -1,7 +1,8 @@
-This is block of JSON and the byte-code that generates it.
+This is block of JSON and the byte-code that generates it
+
+# JSON - from http://json.org/example.html
 
 ```
-// JSON - from http://json.org/example.html
 {
   "menu": {
     "id": "file",
@@ -15,8 +16,11 @@ This is block of JSON and the byte-code that generates it.
     }
   }
 }
+```
 
-// Ema - long form
+# Ema - long form
+
+```
 push('menu', 'id', 'file', 'value', 'File', 'popup', 'menuitem', 'value', 'New', 'onclick', 'CreateNewDoc()')
 createObject(2)
 push('value', 'Open', 'onclick', 'OpenDoc()')
@@ -27,8 +31,11 @@ createArray(3)
 createObject(1)
 createObject(3)
 createObject(1)
+```
 
-// Ema - short form
+# Ema - short form
+
+```
 push('menu', 'id', 'file', 'value', 'File', 'popup', 'menuitem', 'value', 'New', 'onclick', 'CreateNewDoc()')
 ]}(2)
 push('value', 'Open', 'onclick', 'OpenDoc()')

@@ -1,7 +1,8 @@
-A slightly more complex function:
+A slightly more complex function
+
+# EM
 
 ```
-// EM
 func exponentialInOut(t) {
   if (t == 0.0 || t == 1.0) {
     t;
@@ -13,8 +14,11 @@ func exponentialInOut(t) {
     -0.5 * pow(2, (-20 * t) + 10) + 1;
   }
 }
+```
 
-// Ema - long form
+# Ema - long form
+
+```
 asmfunc exponentialInOut(t) {
   getSymbol('t')
   push(0)
@@ -56,8 +60,11 @@ asmfunc exponentialInOut(t) {
   )
   ifelse
 }
+```
 
-// Ema - short form
+# Ema - short form
+
+```
 asmfunc exponentialInOut(t) {
   ^t 0 eq
   ^t 1 eq
