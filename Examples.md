@@ -9,8 +9,8 @@ asmfunc min(a,b) {
     getSymbol('a')
     getSymbol('b')
     lt
-    push({ ^'a' })
-    push({ ^'b' })
+    push({ getSymbol('a') })
+    push({ getSymbol('b') })
     ifelse
 }
 
