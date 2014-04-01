@@ -83,3 +83,21 @@ asmfunc exponentialInOut(t) {
   ifelse
 }
 ```
+
+# Ema - short form 2
+
+```
+asmfunc exponentialInOut(t) {
+  if (^t 0 eq ^t 1 eq or) {
+    ^t
+  }
+  else {
+    if (^t 0.5 lt) {
+      push(0.5, 2, 20) ^t mul 10 sub >pow(2) mul
+    }
+    else {
+      push(-0.5, 2, -20) ^t mul 10 add >pow(2) mul 1 add
+    }
+  }
+}
+```
