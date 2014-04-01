@@ -25,4 +25,6 @@ EM and ema are compiled to instructons represented by byte code. The following d
 
 # Examples
 
-- [[Examples|Examples]]
+- [[min.em|min-example]]
+- [[bigger-example.em|exponentialInOut-example]]
+- [[json.em|json-example]]
