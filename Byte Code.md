@@ -1,12 +1,12 @@
-This section describes the instructions available to the execution environment. Each instruction shows stack diagrams representing the expected state of the stack before and after the instruction executes. The items to the left of the instruction show the stack before the instruction executes. The instruction itself is shown in bold. The state of the stack after the instruction executes is to the right of the instruction.
+This section describes the instructions available in the execution environment—the stack machine. Each instruction shows stack diagram indicating how it effects the stack. The instruction includes a brief discussion of how it manipulates the values from the stack and how it generates new values on the stack.
 
-A stack diagram shows the expected type of the items on the stack. The current set of types are: boolean, string, double, object, array, function, and block. If an item may be of any type, the keyword ‘any’ will be used.
+A stack diagram shows the expected state of the stack before and after an instruction executes. The items to the left of the instruction show the stack before the instruction executes. The instruction itself is shown in bold in the middle. The state of the stack after the instruction executes is to the right of the instruction. In some cases, the stack before or after will be empty. That is represented with an em-dash, '—'.
 
-Occasionally, it is unknown what the resulting stack will look like after executing an instruction. Currently, this only occurs when executing functions. Values on the “after” stack diagram will be enclosed in square brackets, ‘[‘ and ‘], to indicate that these values may or may not exist after the instruction executes. To find out the exact state after a function call, you will need to refer to the function’s description.
+Each item on the stack must be one of the following types: array, block, boolean, double, function, mark, null, object, string, and undefined. If an item may be of any type, the keyword ‘any’ will be used. Note that with some instructions, particularly function invocations, it is unknown what the resulting types are or how many values will be generated. For those cases, the keyword 'result' will be used. 'result' indicates zero or more 'any' values. To learn more about a function's affect on the stack, you will need to review the function's description.
 
-If a “before” stack diagram contains an en-dash, that indicates that no items will be removed from the stack when the instruction executes. If an “after” stack diagram contains an en-dash, that indicates no entries will be added to the stack when the instruction executes.
+If an instruction can include configuration data, that is shown in parenthesis following the instruction name. A comma-delimited list of one or more types appears in the parenthesis.
 
-If an instruction can include configuration data, that is shown in parenthesis following but touching the instruction name. A comma-delimited list of one or more types appears in the parenthesis.
+In some cases, it is more meaningful to use a description of a value instead of its actual type. The text describing the instructions will clarify those value types.
 
 # break
 
@@ -17,10 +17,14 @@ This is a no-op. It simply logs "break!". Future versions of Expresssion Machine
 
 _mark_ _elem1_ _elem2_ _..._ _elemN_ **createArray** _array_
 
+Create an new array from the elements on the stack. Each element can be of any type. Items are removed from the stack until a 'mark' is encountered. The mark is removed from the stack but is not included in the resulting array. The resulting array items appear in the order the items were on the stack, from deepest to shallowest in the stack.
+
 
 # createArray(count)
 
 _elem1_ _elem2_ _..._ _elemN_ **createArray(**_size_**)** _array_
+
+Create an new array from the elements on the stack. Each element can be of any type. The instruction indicates how many items are removed from the stack. The resulting array items appear in the order the items were on the stack, from deepest to shallowest in the stack.
 
 
 # getElement

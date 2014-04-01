@@ -1,5 +1,3 @@
-# Built-in Functions
-
 # Colors
 
 - rgb(red, green, blue)
