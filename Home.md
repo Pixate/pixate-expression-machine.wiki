@@ -4,7 +4,9 @@ Expression Machine consists of a high-level language, an assembly language, byte
 
 # EM Language
 
-EM is very similar to JavaScript; however, it is only a subset and it does diverge from JavaScript in places. Perhaps the most obvious difference is that EM does not support assignment other than with the creation of symbols. The main purpose of EM is to serve as glue in places where small bits of math and logic need to be executed at runtime, which typically requires look-ups only. If needed, intermediate values can be stored via 'sym' declarations which will assign that value to the scope that contains it.
+EM is very similar to JavaScript; however, it is only a subset and it does diverge from JavaScript in places. Perhaps the most obvious difference is that EM does not support assignment other than with the creation of symbols.
+
+The main purpose of EM is to serve as glue in places where small bits of math and logic need to be executed at runtime, which typically requires look-ups only. If needed, intermediate values can be stored via 'sym' declarations which will assign that value to the scope that contains it.
 
 Below are some descriptions of EM's syntax and its built-in types, functions, and constants.
 
