@@ -22,3 +22,7 @@ EM is compiled down to byte code that is executed in a stack machine. It is poss
 EM and ema are compiled to instructons represented by byte code. The following document describes the instructions available in the stack machine execution environment
 
 - [[Byte Code|Byte Code]]
+
+# Examples
+
+- [[Examples|Examples]]
