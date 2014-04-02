@@ -46,7 +46,10 @@ no methods
 ## Methods
 
 - forEach(function)
-    - function is of type 'func(_string_, _any_, _index_)'
+    - function is of type 'func(_key_, _value_, _index_)'
+    - key is a string
+    - value is of type 'any'
+    - index is an unsigned integer
 - keys():_array<string>_
 - length():_uint_
 - reverse()
