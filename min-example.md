@@ -27,4 +27,15 @@ asmfunc(a,b) {
   ^a ^b lt
   { ^a } { ^b } ifelse
 }
+
+# Ema - short form 2
+```
+asmfunc(a,b) {
+  if (^a ^b lt) {
+    ^a
+  }
+  else {
+    ^b
+  }
+}
 ```
