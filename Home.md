@@ -8,7 +8,7 @@ EM is very similar to JavaScript; however, it is only a subset and it does diver
 
 The main purpose of EM is to serve as glue in places where small bits of math and logic need to be executed at runtime. Typically, this requires look-ups only. If needed, intermediate values can be stored via 'sym' declarations which will assign that value to the scope that contains it.
 
-Below are some descriptions of EM's syntax and its built-in types, functions, and constants.
+Below are some descriptions of EM's features, syntax, built-in types, functions, and constants.
 
 - [[EM Features|Features]]
 - [[EM Syntax|EM Syntax]]
