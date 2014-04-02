@@ -8,46 +8,9 @@ EM is very similar to JavaScript; however, it is only a subset and it does diver
 
 The main purpose of EM is to serve as glue in places where small bits of math and logic need to be executed at runtime. Typically, this requires look-ups only. If needed, intermediate values can be stored via 'sym' declarations which will assign that value to the scope that contains it.
 
-## Features
-
-- Lexical scoping
-    - Symbols
-    - Functions—declarations
-- Function arguments may have default values
-- Everything, except func declarations and sym declarations, is an expression
-    - No 'return' statement
-- JSON support built-in
-    - Object literals
-    - Array literals
-    - Strings
-    - Booleans—true and false
-    - null
-    - undefined—not included in JSON
-- Invocation object
-    - myArray.reverse()
-    - 'this' keyword
-        - sym t = { name: 'ema', getName: func() { **this**.name } }; t.getName()
-- Extensibility
-    - New values types via protocols
-        - [PXExpressionValue](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionValue.h)
-        - [PXExpressionArray](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionArray.h)
-        - [PXExpressionObject](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionObject.h)
-        - [PXExpressionFunction](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionFunction.h)
-    - Custom functions
-        - [PXExpressionFunction](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionFunction.h)
-        - [PXFunctionValueBase](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXFunctionValueBase.m)
-        - [PXByteCodeFunction](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/BuiltIns/ByteCode/PXByteCodeFunction.m)
-        - [PXCosFunction](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/BuiltIns/Math/PXCosFunction.m) - example function
-    - Custom objects
-        - [PXExpressionObject](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionObject.h)
-        - [PXObjectValue](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXObjectValue.m)
-        - [PXObjectValueWrapper](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Bridge/PXObjectValueWrapper.m)
-            - Map selectors to a property name
-            - Add a obj-c property and expose as an EM property
-            - Auto-wrap properties by adopting the PXExpressionExports protocol
-
 Below are some descriptions of EM's syntax and its built-in types, functions, and constants.
 
+- [[EM Features|Features]]
 - [[EM Syntax|EM Syntax]]
 - [[Built-in Types|Built-in Types]]
 - [[Built-in Functions|Built-in Functions]]
