@@ -8,6 +8,39 @@ EM is very similar to JavaScript; however, it is only a subset and it does diver
 
 The main purpose of EM is to serve as glue in places where small bits of math and logic need to be executed at runtime. Typically, this requires look-ups only. If needed, intermediate values can be stored via 'sym' declarations which will assign that value to the scope that contains it.
 
+## Features
+
+- Lexical scoping
+    - Symbols
+    - Functions—declarations
+- Function arguments may have default values
+- Everything, except func declarations and sym declarations, is an expression
+    - No 'return' statement
+- JSON support built-in
+    - Object literals
+    - Array literals
+    - Strings
+    - Booleans—true and false
+    - null
+    - undefined
+- Invocation object
+    - 'this' keyword—myArray.reverse()
+- Extensible
+    - New values types via protocols
+        - PXExpressionValue
+        - PXExpressionArray
+        - PXExpressionObject
+        - PXExpressionFunction
+    - Custom functions
+        - PXExpressionFunction
+        - PXFunctionValueBase
+        - PXByteCodeFunction
+    - Custom objects
+        - PXExpressionObject
+        - PXObjectValue
+        - PXObjectValueWrapper
+            - PXExpressionExports protocol
+
 Below are some descriptions of EM's syntax and its built-in types, functions, and constants.
 
 - [[EM Syntax|EM Syntax]]
