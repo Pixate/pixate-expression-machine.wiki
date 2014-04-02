@@ -182,6 +182,7 @@ invocation-expression
     |   invocation-expression '(' ')'
     |   invocation-expression '[' expression ']'
     |   invocation-expression '.' IDENTIFIER
+    |   invocation-expression '{' expression '}'
     ;
 
 // level 11
@@ -194,6 +195,7 @@ arguments
 member-expression
     :   member-expression '[' expression ']'
     |   member-expression '.' IDENTIFIER
+    |   member-expression '{' expression '}'
     |   function-expression
     |   primary
     ;

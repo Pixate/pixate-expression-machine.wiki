@@ -2,12 +2,17 @@
 
 ## Methods
 
-- forEach(func(_element_, _index_))
+- forEach(_function_)
+    - function if of type 'func(_element_, _index_)''
+- join(_delimiter_=""):_string_
 - length():_uint_
-- map(func(_element_, _index_):_any_):_array_
+- map(_function_):_array_
+    - function is of type 'func(_element_, _index_):_any_'
 - pop():any
 - push(_any_)
-- reduce(func(_any_, _any_, _index_), _first_):_any_
+- reduce(_function_, _first_):_any_
+    - function is of type 'func(_any_, _any_, _index_)''
+    - first is of type 'any'
 - reverse()
 - shift(_any_)
 - unshift():_any_
@@ -40,7 +45,8 @@ no methods
 
 ## Methods
 
-- forEach(func(_string_, _any_, _index_))
+- forEach(function)
+    - function is of type 'func(_string_, _any_, _index_)'
 - length():_uint_
 - reverse()
 
