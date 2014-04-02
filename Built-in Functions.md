@@ -23,3 +23,9 @@
 - normalize(value, low, high)
 - lerp(start, end, t)
 - map(value, start1, end1, start2, end2, clampResult = false)
+
+# URLS
+
+- url(part+)
+    - Each part will be treated as a string value
+    - All parts will be joined without a delimiter between them
