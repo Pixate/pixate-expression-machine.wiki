@@ -25,7 +25,7 @@
         - [PXExpressionArray](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionArray.h)
         - [PXExpressionObject](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionObject.h)
         - [PXExpressionFunction](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionFunction.h)
-    - Custom functions
+    - Custom functions and methods
         - [PXExpressionFunction](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionFunction.h)
         - [PXFunctionValueBase](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXFunctionValueBase.m)
         - [PXByteCodeFunction](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/BuiltIns/ByteCode/PXByteCodeFunction.m)
