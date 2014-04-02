@@ -24,7 +24,9 @@ The main purpose of EM is to serve as glue in places where small bits of math an
     - null
     - undefined—not included in JSON
 - Invocation object
-    - 'this' keyword—myArray.reverse()
+    - myArray.reverse()
+    - 'this' keyword
+        - sym t = { name: 'ema', getName: func() { **this**.name } }; t.getName()
 - Extensible
     - New values types via protocols
         - [PXExpressionValue](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionValue.h)
