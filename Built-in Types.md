@@ -47,8 +47,10 @@ no methods
 
 - forEach(function)
     - function is of type 'func(_string_, _any_, _index_)'
+- keys():_array<string>_
 - length():_uint_
 - reverse()
+- values():_array<any>_
 
 # String
 
