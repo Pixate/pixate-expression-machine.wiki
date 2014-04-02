@@ -42,7 +42,7 @@ The main purpose of EM is to serve as glue in places where small bits of math an
         - [PXExpressionObject](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionObject.h)
         - [PXObjectValue](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXObjectValue.m)
         - [PXObjectValueWrapper](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Bridge/PXObjectValueWrapper.m)
-            - PXExpressionExports protocol
+            - Auto-wrap properties by adopting the PXExpressionExports protocol
 
 Below are some descriptions of EM's syntax and its built-in types, functions, and constants.
 
