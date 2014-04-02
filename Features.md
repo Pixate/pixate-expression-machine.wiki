@@ -30,6 +30,7 @@
         - [PXFunctionValueBase](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXFunctionValueBase.m)
         - [PXByteCodeFunction](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/BuiltIns/ByteCode/PXByteCodeFunction.m)
         - [PXCosFunction](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/BuiltIns/Math/PXCosFunction.m) - example function
+        - [PXArrayReduceMethod](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/BuiltIns/Arrays/PXArrayReduceMethod.m) - example method
     - Custom objects
         - [PXExpressionObject](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionObject.h)
         - [PXObjectValue](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXObjectValue.m)
