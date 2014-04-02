@@ -27,7 +27,7 @@ The main purpose of EM is to serve as glue in places where small bits of math an
     - 'this' keyword—myArray.reverse()
 - Extensible
     - New values types via protocols
-        - PXExpressionValue
+        - [PXExpressionValue|https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionValue.h]
         - PXExpressionArray
         - PXExpressionObject
         - PXExpressionFunction
