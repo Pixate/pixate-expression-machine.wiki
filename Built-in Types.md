@@ -54,7 +54,10 @@ no methods
 
 # String
 
-no methods
+- length():_uint_
+- substring(_offset_, _length_):_string_
+    - offset is an unsigned integer
+    - length is an unsigned integer
 
 # Undefined
 
