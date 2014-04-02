@@ -1,16 +1,20 @@
 - Lexical scoping
     - Symbols
     - Functions—declarations
-- Function arguments may have default values
-- Everything, except func declarations and sym declarations, is an expression
+- Function arguments may have default Values
+    - func sample(a, b=10, c=true) { ... }
+- Everything, except func and sym declarations, is an expression
     - No 'return' statement
 - JSON support built-in
     - Object literals
     - Array literals
     - Strings
-    - Booleans—true and false
+    - Booleans
+        - true
+        - false
     - null
-    - undefined—not included in JSON
+    - undefined
+        - not included in JSON
 - Invocation object
     - myArray.reverse()
     - 'this' keyword
