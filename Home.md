@@ -22,7 +22,7 @@ The main purpose of EM is to serve as glue in places where small bits of math an
     - Strings
     - Booleans—true and false
     - null
-    - undefined
+    - undefined—not included in JSON
 - Invocation object
     - 'this' keyword—myArray.reverse()
 - Extensible
