@@ -27,18 +27,18 @@ The main purpose of EM is to serve as glue in places where small bits of math an
     - 'this' keyword—myArray.reverse()
 - Extensible
     - New values types via protocols
-        - [PXExpressionValue|https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionValue.h]
-        - PXExpressionArray
-        - PXExpressionObject
-        - PXExpressionFunction
+        - [PXExpressionValue](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionValue.h)
+        - [PXExpressionArray](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionArray.h)
+        - [PXExpressionObject](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionObject.h)
+        - [PXExpressionFunction](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionFunction.h)
     - Custom functions
-        - PXExpressionFunction
-        - PXFunctionValueBase
-        - PXByteCodeFunction
+        - [PXExpressionFunction](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionFunction.h)
+        - [PXFunctionValueBase](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXFunctionValueBase.h)
+        - [PXByteCodeFunction](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/BuiltIns/ByteCode/PXByteCodeFunction.h)
     - Custom objects
-        - PXExpressionObject
-        - PXObjectValue
-        - PXObjectValueWrapper
+        - [PXExpressionObject](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXExpressionObject.h)
+        - [PXObjectValue](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Values/PXObjectValue.h)
+        - [PXObjectValueWrapper](https://github.com/Pixate/pixate-expression-machine/blob/master/src/ExpressionMachine/Bridge/PXObjectValueWrapper.h)
             - PXExpressionExports protocol
 
 Below are some descriptions of EM's syntax and its built-in types, functions, and constants.
