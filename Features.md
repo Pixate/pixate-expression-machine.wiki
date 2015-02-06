@@ -1,4 +1,4 @@
-- Lexical scoping
+- Dynamic scoping
     - Symbols
     - Functions—declarations
 - Function arguments may have default Values
